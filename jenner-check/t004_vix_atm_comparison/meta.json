@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_vix_atm_comparison",
+  "source_file": "Vix Modelling.sas",
+  "source_blob_sha": "d124f1eef1b878bb128290fa11f73f24efe14400",
+  "source_commit": "e50f5d002c46f1ddaf35afff569b2f10d99369e4",
+  "notes": "Part 3: UNION of near/next-term volatility tables, join against at-the-money implied volatility, then PROC MEANS and PROC REG on the resulting difference series, copied verbatim except an added ORDER BY on the UNION (not present in the original) purely to make the captured PROC PRINT of combine_VIX_vol deterministic -- SQL UNION row order is unspecified and the nondeterminism doesn't touch any of the comparison logic itself. near_vol/next_vol/ATM_IV_SPX are small hand-built tables shaped like earlier pipeline outputs."
+}

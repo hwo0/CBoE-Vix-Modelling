@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-15T06:19:00Z",
+  "_captured_run_id": "r_1b184b19ace94f0c83a4c2de14756b18",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote spx (16 rows, 9 columns).",
+    "NOTE: Table F_spx created.",
+    "NOTE: PROC PRINT completed: 4 observations printed, 9 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

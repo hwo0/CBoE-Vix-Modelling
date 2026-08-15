@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-15T06:19:00Z",
+  "_captured_run_id": "r_1b6be46987f3421aad9e2cac7570a38d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table combine_VIX_vol created.",
+    "NOTE: Table Difference created.",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: PROC REG: processed 1 job(s) in batch"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

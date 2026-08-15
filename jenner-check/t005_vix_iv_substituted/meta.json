@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_vix_iv_substituted",
+  "source_file": "Vix Modelling.sas",
+  "source_blob_sha": "d124f1eef1b878bb128290fa11f73f24efe14400",
+  "source_commit": "e50f5d002c46f1ddaf35afff569b2f10d99369e4",
+  "notes": "Part 3 'For Fun!' section: splits at-the-money implied volatility into near/next term, joins them, then applies the author's alternate index-value formula (implied-vol terms squared, unlike the primary VIX formula). Copied verbatim. ATM_IV_SPX is a small hand-built table shaped like the Newton-Raphson solver's output, standing in for the original's CSV-driven chain."
+}

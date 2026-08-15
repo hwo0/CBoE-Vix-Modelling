@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-15T06:19:00Z",
+  "_captured_run_id": "r_5c9b1219509b4c3b87389b3d45ab493e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table IV_near created.",
+    "NOTE: Table IV_next created.",
+    "NOTE: Wrote IV (2 rows, 6 columns).",
+    "NOTE: PROC PRINT completed: 2 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

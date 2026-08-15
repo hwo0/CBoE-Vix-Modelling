@@ -1,0 +1,54 @@
+                                            Near & Next-Term Vix Volatility
+
+  Obs       date  tau             t        f    k0   contrib_sum    volatility
+    1  02JAN2014    9  0.0246575342  1828.35  1840  0.0005370486  0.0419348108
+    2  02JAN2014   30  0.0821917808   1832.1  1840  0.0004375964  0.0104238993
+    3  03JAN2014    9  0.0246575342   1828.4  1840  0.0005620112  0.0438712034
+    4  03JAN2014   30  0.0821917808  1832.55  1840  0.0004512207  0.0107601321
+
+                                            Near & Next-Term Vix Volatility
+
+                          Difference between VIX Volatility & At-the-Money Implied Volatility
+
+  Obs       date  tau       VIX_Vol  ATM_IV     Difference
+    1  02JAN2014    9  0.2047799082  0.2154  -0.0106200918
+    2  02JAN2014   30   0.102097499  0.2087   -0.106602501
+    3  03JAN2014    9  0.2094545378  0.2201  -0.0106454622
+    4  03JAN2014   30  0.1037310566  0.2119  -0.1081689434
+
+                                               Mean & Variance comparison
+
+                                                  The MEANS Procedure
+
+ Variable                Mean        Variance
+ --------------------------------------------
+ date           19725.5000000       0.3333333
+ tau               19.5000000     147.0000000
+ VIX_Vol            0.1550158       0.0036235
+ ATM_IV             0.2140250       0.0000239
+ Difference        -0.0590092       0.0031208
+ --------------------------------------------
+
+                                               Mean & Variance comparison
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: VIX_Vol                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         0.00871      0.00871      8.05    0.1051
+Error                   2         0.00216      0.00108                    
+Corrected Total         3         0.01087                                 
+
+Root MSE           0.03290    R-Square            0.8009
+Dependent Mean       0.15502    Adj R-Sq            0.7014
+Coeff Var         21.22063
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  -2.20394         0.83181     -2.65    0.1178
+ATM_IV            1  11.02189         3.88573      2.84    0.1051
+

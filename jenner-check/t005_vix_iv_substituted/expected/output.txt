@@ -1,0 +1,30 @@
+                                           ATM Implied Volatility - Near Term
+
+  Obs       date  tau             t  implied_volatility
+    1  02JAN2014    9  0.0246575342              0.2154
+    2  03JAN2014    9  0.0246575342              0.2201
+
+                                           ATM Implied Volatility - Near Term
+
+                                           ATM Implied Volatility - Next Term
+
+  Obs       date  tau             t  implied_volatility
+    1  02JAN2014   30  0.0821917808              0.2087
+    2  03JAN2014   30  0.0821917808              0.2119
+
+                                           ATM Implied Volatility - Next Term
+
+                                           ATM Implied Volatility - Next Term
+
+
+  Obs       date            T1    VOL1            T2    VOL2
+-----  ---------  ------------  ------  ------------  ------
+    1  02JAN2014  0.0246575342  0.2154  0.0821917808  0.2087
+    2  03JAN2014  0.0246575342  0.2201  0.0821917808  0.2119
+
+                              Index Value calculated with At-The-Money Implied Volatility
+
+  Obs       date     IV
+    1  02JAN2014  20.87
+    2  03JAN2014  21.19
+

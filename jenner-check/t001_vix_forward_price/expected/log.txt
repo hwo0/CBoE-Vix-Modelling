@@ -1,0 +1,28 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA spx
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: Read 16 rows from DATALINES.
+NOTE: Wrote spx (16 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA spx
+
+
+NOTE: Read 16 rows from spx.
+NOTE: Wrote spx (16 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=spx
+
+NOTE: PROC PRINT completed: 10 observations printed, 9 variables
+NOTE: PROC SQL 
+
+NOTE: Table F_spx created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=F_spx
+
+NOTE: PROC PRINT completed: 4 observations printed, 9 variables

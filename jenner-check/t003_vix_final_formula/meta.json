@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_vix_final_formula",
+  "source_file": "Vix Modelling.sas",
+  "source_blob_sha": "d124f1eef1b878bb128290fa11f73f24efe14400",
+  "source_commit": "e50f5d002c46f1ddaf35afff569b2f10d99369e4",
+  "notes": "Part 1, Sub Tasks 3-4: PROC SQL SUM-of-contributions variance formula for near/next-term volatility, then the CBOE VIX combination DATA step formula (weighted sqrt of near/next-term variance interpolated to a 30-day horizon), copied verbatim. nearterm/nextterm are small hand-built tables shaped like the PROC IML contribution output from the previous pipeline stage, standing in for the original's CSV-driven chain. Produces a real VIX value (10.21) from the mock chain."
+}
