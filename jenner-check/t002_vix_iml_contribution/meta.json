@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_vix_iml_contribution",
+  "source_file": "Vix Modelling.sas",
+  "source_blob_sha": "d124f1eef1b878bb128290fa11f73f24efe14400",
+  "source_commit": "e50f5d002c46f1ddaf35afff569b2f10d99369e4",
+  "notes": "Part 1, Sub Task 2 Step 1: PROC IML delta-K computation (boundary rules for first/last row and same-tau runs) and the CBOE contribution-by-strike formula, copied verbatim from the original's near-term IML block. near_MQ is an 8-row hand-built table shaped like the mid-quote table the earlier pipeline steps produce (date, tau, Ki, K0, call, r, put, F, MQ), standing in for the original's dependency on the CSV-driven mid-quote step."
+}

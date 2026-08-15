@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_vix_forward_price",
+  "source_file": "Vix Modelling.sas",
+  "source_blob_sha": "d124f1eef1b878bb128290fa11f73f24efe14400",
+  "source_commit": "e50f5d002c46f1ddaf35afff569b2f10d99369e4",
+  "notes": "Part 1, Steps 1-2: absolute call/put difference and forward index price F, then PROC SQL GROUP BY/HAVING to isolate the min-abs-diff row per date/tau. Original imports /home/Project/option(Jan2014-Feb2014).csv via PROC IMPORT; replaced with a 16-row inline DATALINES option chain (2 dates x 2 tenors x 4 strikes) shaped to the same columns (date, tau, K, r, call_option_price, put_option_price, S)."
+}

@@ -1,0 +1,42 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA ATM_IV_SPX
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote ATM_IV_SPX (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table IV_near created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=IV_near
+
+NOTE: PROC PRINT completed: 2 observations printed, 4 variables
+NOTE: PROC SQL 
+
+NOTE: Table IV_next created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=IV_next
+
+NOTE: PROC PRINT completed: 2 observations printed, 4 variables
+NOTE: PROC SQL 
+
+NOTE: Table OPTIONS_IV created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=OPTIONS_IV
+
+NOTE: PROC PRINT completed: 2 observations printed, 5 variables
+NOTE: DATA IV
+
+
+NOTE: Read 2 rows from OPTIONS_IV.
+NOTE: Wrote IV (2 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=IV
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables
